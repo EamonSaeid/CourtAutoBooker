@@ -1,0 +1,15 @@
+.env
+
+# Captured requests - these contain a (stale) auth token and my encoded contact
+# id, so they stay local. Run capture_requests.py to make your own.
+base_requests/
+
+# Old notebooks, logs and dead scripts kept out of the repo
+_archive_not_for_github/
+
+*.log
+failed_requests/
+
+.venv/
+__pycache__/
+*.pyc
